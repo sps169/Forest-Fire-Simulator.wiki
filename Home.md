@@ -8,7 +8,6 @@ Bienvenido a la Wiki del proyecto Forest Fire Simulator!
 2. Análisis
    - Análisis de las tecnologías
    - Productos similares
-   - Análisis de mercado (DAFO).
    - Requisitos del proyecto
 3. Diseño de la solución
 4. Implantación
