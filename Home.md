@@ -12,7 +12,7 @@ Bienvenido a la Wiki del proyecto Forest Fire Simulator!
 3. [Diseño](https://github.com/sps169/Forest-Fire-Simulator/wiki/3.-Dise%C3%B1o)
    - [Diseño de la interfaz](https://github.com/sps169/Forest-Fire-Simulator/wiki/3.1.-Dise%C3%B1o-de-la-interfaz)
    - [Diseño de la lógica](https://github.com/sps169/Forest-Fire-Simulator/wiki/3.2.-Dise%C3%B1o-de-la-l%C3%B3gica)
-4. Implantación
-5. Conclusiones
-6. Trabajo Futuro
-7. Bibliografía
+4. [Implantación](https://github.com/sps169/Forest-Fire-Simulator/wiki/4.-Implantaci%C3%B3n)
+5. [Conclusiones](https://github.com/sps169/Forest-Fire-Simulator/wiki/5.-Conclusiones)
+6. [Trabajo Futuro](https://github.com/sps169/Forest-Fire-Simulator/wiki/6.-Trabajo-Futuro)
+7. [Bibliografía](https://github.com/sps169/Forest-Fire-Simulator/wiki/7.-Bibliograf%C3%ADa)
